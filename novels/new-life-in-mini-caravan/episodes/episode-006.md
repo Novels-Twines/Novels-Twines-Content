@@ -2,7 +2,7 @@
 id: new-life-in-mini-caravan-episode-006
 novelId: new-life-in-mini-caravan
 title: Chasing Waterfalls on the Road to Araku
-episode: 6
+episode: "006"
 order: 6
 summary: "Leaving Paderu behind, Jayanth and Akhil take a detour to Kothapalli Waterfalls, discover the natural beauty and cultural stories of Dumbriguda, and finally arrive in Araku Valley. Their first evening in the valley brings them closer to its coffee-growing heritage, tribal traditions and mountain atmosphere."
 status: published
