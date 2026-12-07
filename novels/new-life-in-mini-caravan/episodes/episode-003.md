@@ -1,5 +1,5 @@
 **Series:** Caravan Diaries – Two Friends, One Road  
- **Episode:** 01  
+ **Episode:** 03  
  **Route:** Uppal → Suryapet → Palair Lake → Khammam  
  **Format:** Cinematic travel documentary + entertaining vlog  
  **Estimated episode duration:** 35–45 minutes  
