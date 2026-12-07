@@ -2,7 +2,7 @@
 id: new-life-in-mini-caravan-episode-001
 novelId: new-life-in-mini-caravan
 title: The Van That Nobody Wanted
-episode: 1
+episode: "001"
 order: 1
 summary: Jayanth quietly searches for a vehicle that could become his future caravan. A chance meeting with Akhil and an unexpected sight bring his secret dream one step closer.
 status: published
