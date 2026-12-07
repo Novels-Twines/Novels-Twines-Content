@@ -8,6 +8,7 @@
     "id",
     "novelId",
     "title",
+    "episode",
     "order",
     "status"
   ],
@@ -24,6 +25,11 @@
       "type": "string",
       "minLength": 1,
       "maxLength": 160
+    },
+    "episode": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "The reader-facing episode number. Keep this aligned with order."
     },
     "order": {
       "type": "integer",

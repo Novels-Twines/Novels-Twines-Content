@@ -2,13 +2,14 @@
 id: your-novel-id-episode-001
 novelId: your-novel-id
 title: The First Journey
+episode: 1
 order: 1
 summary: A concise, spoiler-conscious description written for readers.
 status: draft
 publishedAt: null
 ---
 
-# Episode 1 — The First Journey
+# Episode 001 — The First Journey
 
 > An optional epigraph that establishes the emotional atmosphere of the chapter.
 
