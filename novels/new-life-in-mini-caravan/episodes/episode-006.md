@@ -30,9 +30,7 @@ publishedAt: "2026-12-07T00:00:00Z"
 
 ## 1. 5:45 AM – The Morning of the Waterfalls
 
-The morning in Paderu was unusually quiet.
-
-A thin layer of mist hung over the distant hills. The rooftops of nearby buildings were still damp from the cool night air, and a few people were already walking through the streets.
+Paderu woke slowly beneath a veil of mist. The distant hills were softened by the morning haze, and the rooftops still held the dampness of the night. A few early risers moved along the streets while the rest of the town seemed content to take its time.
 
 Inside the caravan, Jayanth was awake.
 
@@ -1219,4 +1217,3 @@ We'll visit its museums, learn about its coffee, discover its gardens and viewpo
 > “We travelled hundreds of kilometres to reach Araku. But the real journey begins when we start understanding it.”
 
 **Next Episode:** Episode 07 – The Hidden Stories of Araku Valley
-****
