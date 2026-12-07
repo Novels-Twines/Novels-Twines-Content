@@ -2,7 +2,7 @@
 id: new-life-in-mini-caravan-episode-008
 novelId: new-life-in-mini-caravan
 title: The Unexpected Return – When Our First Trip Took a Different Turn
-episode: 8
+episode: "008"
 order: 8
 summary: "After reaching Araku Valley, Jayanth and Akhil expect another beautiful day of exploration. But the excitement of their first caravan trip turns into concern when both wake up with cold symptoms, fever and body aches. As their health worsens, they seek medical attention, cancel their remaining destinations and make the difficult decision to return to Hyderabad."
 status: published
