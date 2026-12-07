@@ -32,9 +32,9 @@ publishedAt: "2026-12-07T00:00:00Z"
 
 ## 1. A Morning That Didn't Feel Right
 
-It was around 6:30 AM in Araku Valley.
+At around 6:30 in the morning, Araku Valley was beginning to emerge from the mist. Fog rested over the distant hills, and the trees outside the caravan stirred in the cool breeze. It was the kind of morning Jayanth had imagined when he first dreamed of travelling in a home on wheels.
 
-The mountains were slowly emerging from the morning mist. A thin layer of fog covered the distant hills, while the trees outside the caravan moved gently in the cool breeze.
+But inside the caravan, something was wrong.
 
 Inside the caravan, everything was quiet.
 
