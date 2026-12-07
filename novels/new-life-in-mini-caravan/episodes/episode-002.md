@@ -2,7 +2,7 @@
 id: new-life-in-mini-caravan-episode-002
 novelId: new-life-in-mini-caravan
 title: The Secret Hands Behind the Build
-episode: 2
+episode: "002"
 order: 2
 summary: "As Jayanth begins planning the Bolero's transformation, Akhil discovers the secret project and quietly decides to support his friend's dream."
 status: published
