@@ -25,11 +25,9 @@ publishedAt: "2026-12-07T00:00:00Z"
 
 **6:12 AM – Araku Valley**
 
-The first rays of sunlight slowly entered the caravan through the curtains.
+The first light slipped through the caravan curtains and settled across the bed. Outside, Araku was still half-asleep. Mist softened the outlines of the hills, birds called from the trees, and the low rumble of a passing vehicle briefly crossed the quiet morning.
 
-Outside, the valley was still waking up.
-
-A thin layer of mist rested over the distant hills. Birds called from the trees, and somewhere beyond the road, a vehicle passed with the low rumble of an engine.
+For a few seconds, Jayanth stayed still. After days of highways and changing landscapes, waking up among these hills felt like the reward he had been carrying in his imagination.
 
 Inside the caravan, Akhil was sleeping diagonally across the bed.
 
@@ -1045,6 +1043,6 @@ It's the beginning."
 
 ### Next Episode Preview
 
-**Episode 08 – Into the Depths of Borra Caves**
+**Episode 08 – The Unexpected Return: When Our First Trip Took a Different Turn**
 
    **The journey continues...**
