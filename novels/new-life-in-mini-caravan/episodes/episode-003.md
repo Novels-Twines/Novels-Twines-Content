@@ -26,11 +26,11 @@ publishedAt: "2026-12-07T00:00:00Z"
 **Location:** Uppal, Hyderabad  
 **Time:** 9:15 PM
 
-The night was unusually exciting.
+The night before departure seemed to have its own electricity. Even the familiar street outside Jayanth's home felt different. Under the streetlights, the modified Bolero stood waiting—not as the old vehicle they had first found, but as the small travelling home they had spent months imagining.
 
-Outside, the modified Bolero caravan stood parked under the streetlights. Its exterior had finally received the attention it deserved, and its interior had been transformed into a small travelling home.
+Every part of it carried a decision: the sleeping arrangement, the storage, the electrical setup, the little comforts they had managed to fit into a limited space. It was not a luxury motorhome, and it was not meant to be. It was their first attempt at turning an ordinary vehicle into the beginning of a different kind of life.
 
-After all the planning, discussions, expenses and customization work, the vehicle was finally ready for its first proper road trip.
+Tomorrow, they would find out what all that planning felt like on the open road.
 
 Jayanth stood beside it, checking the luggage one last time.
 
