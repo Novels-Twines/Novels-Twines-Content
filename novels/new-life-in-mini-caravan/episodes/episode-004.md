@@ -2,7 +2,7 @@
 id: new-life-in-mini-caravan-episode-004
 novelId: new-life-in-mini-caravan
 title: The Stories of the Godavari
-episode: 4
+episode: "004"
 order: 4
 summary: "Leaving Khammam behind, Jayanth and Akhil travel through Devarapalli towards Rajahmundry, where the mighty Godavari, its historic bridges, ancient literary heritage and the legacy of Sir Arthur Cotton turn their caravan journey into a lesson in history, engineering and friendship."
 status: published
