@@ -215,16 +215,85 @@ The public website loads the matching `novel.json` file, then loads the episode 
 
 ## 11. Current starter records and publication status
 
-The repository includes the starter novel **NEW LIFE IN MINI-CARAVAN** and a planned ColorNovel record. The normal novel's metadata is currently marked `published` and its ID is included in `catalog/index.json`, so the website can list the novel.
+The repository contains **NEW LIFE IN MINI-CARAVAN**, with eight episode files (episode-001.md through episode-008.md). Check each episode frontmatter status before changing the catalogue or describing its publication state. The novel metadata and public catalogue are the source of truth; documentation must be updated whenever episode publication status changes.
 
-Its first episode, `novels/new-life-in-mini-caravan/episodes/episode-001.md`, is still marked `draft` and contains placeholder text, not a complete chapter. The website intentionally hides this episode from the public episode list and reader. This means the novel may appear in the catalogue with **zero published episodes** until a complete chapter is written, reviewed, and approved.
+The ColorNovel starter record is separate from the public novel catalogue. It must have complete original story content and approved visual pages before publication.
 
-The ColorNovel starter record is not part of the public catalogue. It must have complete original story content and approved visual pages before publication.
-
-Do not change an episode to `published` simply to make it appear on the website. Replace placeholder content with the author's complete original work, review it, and follow the publication workflow above.
+Do not change an episode to published simply to make it appear on the website. Every episode must contain its complete original chapter, pass continuity and editorial review, and follow the publication workflow above.
 
 ## 12. Security, ownership, and licensing
 
 Never commit passwords, API keys, access tokens, session cookies, or GitHub App private keys. The backend must handle privileged publishing credentials server-side.
 
 This repository currently has an MIT LICENSE. That license may not be suitable for creative writing or artwork. Confirm the rights holder's intended license before publishing original content; do not assume the MIT license grants permission to reuse stories or illustrations.
+
+## 13. Write episodes for the digital novel reader
+
+Episode files are Markdown manuscripts, but readers should experience them as a typeset novel—not as a document with visible authoring notes. The website turns manuscript structure into a chapter opening, literary body typography, dialogue styling, scene breaks, and reader-selected paper themes.
+
+### Recommended episode structure
+
+Use YAML frontmatter for publishing metadata. Do not repeat genre, character lists, vehicle details, routes, or internal planning notes in the visible chapter body unless the story itself naturally discusses them.
+
+```markdown
+---
+id: your-novel-id-episode-001
+novelId: your-novel-id
+title: The First Journey
+order: 1
+summary: A concise reader-facing description of this chapter.
+status: draft
+publishedAt: null
+---
+
+# Episode 1 — The First Journey
+
+> An optional epigraph that sets the emotional tone of the chapter.
+
+## 1. The Morning Begins
+
+Narrative prose belongs in complete paragraphs. Keep each paragraph focused on one beat, image, action, or thought. Leave one blank line between paragraphs.
+
+**Jayanth:** "Are we really leaving today?"
+
+**Akhil:** "We have packed everything except your common sense."
+
+Jayanth laughed, but his eyes returned to the road beyond the window.
+
+**Jayanth (thinking):** *This is finally happening.*
+
+---
+
+## 2. The Road Ahead
+
+Continue the scene with sensory detail, character action, and natural conversation.
+```
+
+### Formatting conventions
+
+- **Chapter title:** one opening H1 heading such as `# Episode 1 — Title`. The reader supplies the designed chapter title page, so this heading is not repeated in the body.
+- **Scene headings:** use `## 1. Scene title` for major sections and `### Smaller beat` only when genuinely needed.
+- **Narration:** write polished prose in complete paragraphs. Avoid pressing Enter after every sentence; use a blank line to begin a new paragraph.
+- **Dialogue:** use `**Character:** Spoken words.` Put each speaker turn in its own paragraph. The reader styles the speaker separately from the spoken line.
+- **Thoughts and voice-over:** use `**Character (thinking):** *Private thought.*` or identify voice-over clearly.
+- **Emphasis:** use `*italics*` for thoughts, titles, and light emphasis; use `**bold**` sparingly.
+- **Epigraph:** an optional Markdown blockquote directly after the chapter title.
+- **Scene transition:** use a line containing three hyphens (`---`) between major scene changes. Do not use repeated blank lines or decorative keyboard art.
+- **Lists:** reserve bullets for genuine lists, research notes spoken or shown in-scene, and travel checklists. Do not write the whole chapter as a list.
+- **Images:** use a separate Markdown image block with descriptive alt text. Keep ColorNovel artwork in its own illustrated-page workflow.
+
+### What should not appear as reader-facing prose
+
+Do not include production labels such as Genre, Main Characters, Episode Theme, Vehicle, Route, or Next Destination in the chapter body. Store the approved summary and publishing details in frontmatter or novel metadata. The website suppresses legacy metadata lines in existing episodes, but new episodes should follow this cleaner format.
+
+### Editorial quality checklist
+
+- [ ] The chapter opens with a scene, image, action, or compelling line—not a technical information sheet.
+- [ ] Narration uses complete, varied paragraphs and natural transitions.
+- [ ] Each character has a distinct voice; dialogue is not a sequence of repeated exposition.
+- [ ] Thoughts are clearly distinguished from spoken dialogue.
+- [ ] Research and history are woven into action, discovery, and conversation.
+- [ ] Scene breaks are used only when the time, place, or dramatic focus changes.
+- [ ] The episode title and summary match the actual events.
+- [ ] Continuity, spelling, punctuation, names, locations, and chronology are reviewed before publication.
+- [ ] Frontmatter follows the episode schema and the episode remains draft until approved.
