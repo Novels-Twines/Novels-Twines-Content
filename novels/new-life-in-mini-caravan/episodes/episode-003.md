@@ -2,13 +2,14 @@
 id: new-life-in-mini-caravan-episode-003
 novelId: new-life-in-mini-caravan
 title: The First Miles of Our Caravan Dream
+episode: 3
 order: 3
 summary: "The Bolero is finally ready for its first adventure. Jayanth and Akhil begin their journey from Uppal, exploring Suryapet, Palair Lake and Khammam while discovering the history, culture and stories hidden along the highway."
 status: published
 publishedAt: "2026-12-07T00:00:00Z"
 ---
 
-# Episode 03 – The First Miles of Our Caravan Dream
+# Episode 003 — The First Miles of Our Caravan Dream
 
 > "Every great journey begins with a first step. Ours begins with an old Bolero, a new dream and two friends who have no idea what awaits them."
 
