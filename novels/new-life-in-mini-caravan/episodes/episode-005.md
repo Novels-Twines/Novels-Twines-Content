@@ -2,13 +2,14 @@
 id: new-life-in-mini-caravan-episode-005
 novelId: new-life-in-mini-caravan
 title: From the Godavari Plains to the Gateway of the Hills
+episode: 5
 order: 5
 summary: "Leaving Rajahmundry behind, Jayanth and Akhil travel towards Anakapalle, discover the ancient Buddhist heritage of Bojjannakonda, experience the famous jaggery culture, pass through Waddadi and begin their climb towards Paderu. As the landscape transforms from coastal plains into the Eastern Ghats, their caravan faces its first real hill-country challenge."
 status: published
 publishedAt: "2026-12-07T00:00:00Z"
 ---
 
-# Episode 05 – From the Godavari Plains to the Gateway of the Hills
+# Episode 005 — From the Godavari Plains to the Gateway of the Hills
 
 > “The best journeys don't simply take you from one place to another. They slowly change the world you see through the window.”
 
