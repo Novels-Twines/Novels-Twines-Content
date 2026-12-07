@@ -1,4 +1,10 @@
-**Series:** Caravan Diaries – Two Friends, One Road  
+id: new-life-in-mini-caravan-episode-003
+novelId: new-life-in-mini-caravan
+title: Caravan Diaries – Two Friends, One Road
+order: 3
+summary: "Caravan Diaries – Two Friends, One Road towards Uppal → Suryapet → Palair Lake → Khammam with Jayanth and Akhil 
+publishedAt: "2026-12-07T00:00:00Z"
+---**Series:** Caravan Diaries – Two Friends, One Road  
  **Episode:** 03  
  **Route:** Uppal → Suryapet → Palair Lake → Khammam  
  **Format:** Cinematic travel documentary + entertaining vlog  
