@@ -4,12 +4,8 @@ title: Caravan Diaries – Two Friends, One Road
 order: 3
 summary: "Caravan Diaries – Two Friends, One Road towards Uppal → Suryapet → Palair Lake → Khammam with Jayanth and Akhil 
 publishedAt: "2026-12-07T00:00:00Z"
----**Series:** Caravan Diaries – Two Friends, One Road  
- **Episode:** 03  
- **Route:** Uppal → Suryapet → Palair Lake → Khammam  
- **Format:** Cinematic travel documentary + entertaining vlog  
- **Estimated episode duration:** 35–45 minutes  
- **Presenters:** Jayanth and Akhil  
+
+
 # **SCENE 1 — THE NIGHT BEFORE THE JOURNEY**  
 **Location:** Uppal, Hyderabad  
  **Time:** 9:15 PM  
