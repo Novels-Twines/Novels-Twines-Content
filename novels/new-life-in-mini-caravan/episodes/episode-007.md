@@ -2,7 +2,7 @@
 id: new-life-in-mini-caravan-episode-007
 novelId: new-life-in-mini-caravan
 title: The Hidden Stories of Araku Valley
-episode: 7
+episode: "007"
 order: 7
 summary: "Araku reveals more than beautiful hills. Through its people, history and coffee, Jayanth shares the childhood dream that eventually led him to build a mini caravan and become the traveller he always wanted to be."
 status: published
